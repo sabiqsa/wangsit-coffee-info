@@ -1,0 +1,111 @@
+/*
+ * Hero block — split layout
+ *   mobile : gambar di atas, teks di bawah
+ *   desktop: teks kiri (lebih lebar), gambar kanan
+ */
+.hero-container .hero-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-container {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hero {
+  display: grid;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+}
+
+.hero .hero-content {
+  order: 1;
+  padding: var(--space-6) var(--space-5) var(--space-7);
+}
+
+.hero .hero-media {
+  order: 0;
+  line-height: 0;
+}
+
+.hero .hero-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9; /* pendek di mobile biar headline tetap kelihatan */
+  object-fit: cover;
+}
+
+.hero h1 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--display-font-size);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.hero .hero-content > p:not(.button-wrapper, .eyebrow) {
+  max-width: 44ch;
+  margin: 0 0 var(--space-5);
+  color: var(--text-muted-color);
+}
+
+/* strip info: list biasa dari author → baris info dengan garis pemisah */
+.hero .hero-info {
+  display: grid;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  border-top: 1px solid var(--border-color);
+  list-style: none;
+  font-size: var(--body-font-size-xs);
+}
+
+.hero .hero-info li {
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hero .hero-info strong {
+  display: block;
+  color: var(--text-muted-color);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (width >= 900px) {
+  .hero {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+    gap: var(--space-7);
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .hero .hero-content,
+  .hero .hero-media {
+    order: unset;
+    padding: 0;
+  }
+
+  .hero .hero-media img {
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-l);
+  }
+
+  .hero .hero-info {
+    grid-template-columns: repeat(3, 1fr);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .hero .hero-info li {
+    padding: var(--space-3) var(--space-4) var(--space-3) 0;
+    border-bottom: 0;
+  }
+
+  .hero .hero-info li + li {
+    padding-left: var(--space-4);
+    border-left: 1px solid var(--border-color);
+  }
+}
+
+.hero.no-media {
+  grid-template-columns: 1fr;
+}

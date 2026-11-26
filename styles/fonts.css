@@ -1,0 +1,17 @@
+/*
+ * fonts.css — dimuat LAZY (setelah LCP), jadi download font tidak
+ * menghambat tampilan pertama.
+ *
+ * WangsitCoffee sengaja pakai system font stack (lihat styles.css),
+ * jadi file ini kosong. Mau pakai web font? Contoh:
+ *
+ *   @font-face {
+ *     font-family: fraunces;
+ *     font-weight: 700;
+ *     font-display: swap;
+ *     src: url('../fonts/fraunces-bold.woff2') format('woff2');
+ *   }
+ *
+ * lalu tambahkan juga @font-face "fraunces-fallback" (local('Georgia') +
+ * size-adjust) di styles.css biar tidak ada layout shift (CLS).
+ */

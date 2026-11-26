@@ -1,0 +1,106 @@
+<body>
+  <header></header>
+  <main>
+
+    <div>
+      <p><strong>DESIGN SYSTEM</strong></p>
+      <h1>WangsitCoffee Styleguide</h1>
+      <p>Semua nilai di halaman ini dibaca langsung dari <code>styles/styles.css</code>. Ganti token di sana, halaman ini ikut berubah.</p>
+    </div>
+    <div>
+      <h2>Warna — semantic tokens</h2>
+      <p>Block <strong>hanya</strong> boleh pakai token semantic ini, bukan hex langsung.</p>
+      <div class="design-tokens colors">
+        <div><div>--background-color</div><div>Latar halaman</div></div>
+        <div><div>--surface-color</div><div>Latar kartu / panel</div></div>
+        <div><div>--surface-muted-color</div><div>Section cream</div></div>
+        <div><div>--surface-inverse-color</div><div>Tombol primary, footer</div></div>
+        <div><div>--text-color</div><div>Teks utama</div></div>
+        <div><div>--text-muted-color</div><div>Teks sekunder</div></div>
+        <div><div>--link-color</div><div>Link (kontras 6:1 di atas latar)</div></div>
+        <div><div>--accent-color</div><div>Tombol accent, badge</div></div>
+        <div><div>--success-color</div><div>Status "buka"</div></div>
+        <div><div>--border-color</div><div>Garis & border</div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Warna — primitive palette</h2>
+      <p>Bahan mentah. Dipakai di <code>:root</code> buat mengisi semantic token.</p>
+      <div class="design-tokens colors">
+        <div><div>--color-espresso-900</div><div></div></div>
+        <div><div>--color-espresso-800</div><div></div></div>
+        <div><div>--color-coffee-600</div><div></div></div>
+        <div><div>--color-rust-600</div><div></div></div>
+        <div><div>--color-caramel-400</div><div></div></div>
+        <div><div>--color-caramel-300</div><div></div></div>
+        <div><div>--color-latte-200</div><div></div></div>
+        <div><div>--color-cream-100</div><div></div></div>
+        <div><div>--color-milk-50</div><div></div></div>
+        <div><div>--color-matcha-600</div><div></div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Tipografi</h2>
+      <div class="design-tokens type">
+        <div><div>--heading-font-size-xxl</div><div>h1</div></div>
+        <div><div>--heading-font-size-xl</div><div>h2</div></div>
+        <div><div>--heading-font-size-l</div><div>h3</div></div>
+        <div><div>--heading-font-size-m</div><div>h4</div></div>
+        <div><div>--body-font-size-m</div><div>body</div></div>
+        <div><div>--body-font-size-xs</div><div>caption</div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Spacing</h2>
+      <div class="design-tokens spacing">
+        <div><div>--space-1</div><div>4px</div></div>
+        <div><div>--space-2</div><div>8px</div></div>
+        <div><div>--space-3</div><div>12px</div></div>
+        <div><div>--space-4</div><div>16px</div></div>
+        <div><div>--space-5</div><div>24px</div></div>
+        <div><div>--space-6</div><div>32px</div></div>
+        <div><div>--space-7</div><div>48px</div></div>
+        <div><div>--space-8</div><div>64px</div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Radius</h2>
+      <div class="design-tokens radius">
+        <div><div>--radius-s</div><div>Swatch, input</div></div>
+        <div><div>--radius-m</div><div>Panel kecil</div></div>
+        <div><div>--radius-l</div><div>Kartu, gambar</div></div>
+        <div><div>--radius-pill</div><div>Tombol, badge</div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Tombol</h2>
+      <p>Author bikin tombol cukup dengan format teks di dokumen: <strong>bold</strong> = primary, <em>italic</em> = secondary, bold+italic = accent.</p>
+      <p><strong><a href="/menu">Primary</a></strong></p><p><em><a href="/menu">Secondary</a></em></p><p><strong><em><a href="/menu">Accent</a></em></strong></p>
+    </div>
+    <div>
+      <h2>Section style: dark</h2>
+      <p>Section dark me-remap semua token, jadi block apa pun di dalamnya otomatis ikut gelap. Ini contoh <a href="/menu">link di section gelap</a>.</p>
+      <p><strong><a href="/menu">Primary</a></strong></p><p><em><a href="/menu">Secondary</a></em></p><p><strong><em><a href="/menu">Accent</a></em></strong></p>
+      <div class="section-metadata">
+        <div><div>Style</div><div>dark</div></div>
+      </div>
+    </div>
+    <div>
+      <h2>Block: Menu</h2>
+      <div class="menu">
+        <div><div>Es Kopi Susu Gula Aren <em>Best seller</em></div><div>Contoh item dengan badge</div><div>28K</div></div>
+        <div><div>Item tanpa harga</div><div>Block tetap aman kalau cell kosong</div></div>
+      </div>
+      <h2>Block: Hours</h2>
+      <div class="hours">
+        <div><div>Senin</div><div>07:00 - 22:00</div></div>
+        <div><div>Minggu</div><div>Tutup</div></div>
+      </div>
+      <div class="metadata">
+        <div><div>Title</div><div>Styleguide — WangsitCoffee Design System</div></div>
+        <div><div>Description</div><div>Design tokens, tipografi, tombol, dan block WangsitCoffee.</div></div>
+      </div>
+    </div>
+  </main>
+  <footer></footer>
+</body>

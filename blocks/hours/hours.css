@@ -1,0 +1,47 @@
+.hours {
+  max-width: 420px;
+  padding: var(--space-5);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-l);
+  background-color: var(--surface-color);
+}
+
+.hours .hours-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-4);
+  font-size: var(--body-font-size-s);
+  font-weight: 600;
+}
+
+.hours .hours-status::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--text-muted-color);
+}
+
+.hours .hours-status.is-open::before {
+  background-color: var(--success-color);
+}
+
+.hours .hours-list {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+  font-size: var(--body-font-size-s);
+}
+
+.hours dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.hours .hours-today {
+  font-weight: 700;
+  color: var(--link-color);
+}

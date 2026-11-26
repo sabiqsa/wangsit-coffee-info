@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200">
+  <!-- flat: secangkir kopi dilihat dari atas, di atas meja kayu -->
+  <rect width="960" height="1200" fill="#c98a45"/>
+  <g fill="#b67a39">
+    <rect y="0" width="960" height="6"/><rect y="300" width="960" height="6"/>
+    <rect y="600" width="960" height="6"/><rect y="900" width="960" height="6"/>
+  </g>
+  <circle cx="480" cy="600" r="300" fill="#f5ece0"/>
+  <circle cx="480" cy="600" r="250" fill="#eadbc8"/>
+  <rect x="740" y="560" width="150" height="80" rx="40" fill="#f5ece0"/>
+  <circle cx="480" cy="600" r="190" fill="#f5ece0"/>
+  <circle cx="480" cy="600" r="168" fill="#6b4430"/>
+  <path d="M480 470 C 420 520, 420 600, 480 650 C 540 600, 540 520, 480 470 Z" fill="#ddab72"/>
+  <path d="M480 560 C 440 600, 440 660, 480 720 C 520 660, 520 600, 480 560 Z" fill="#eadbc8"/>
+  <g fill="#3d2a20">
+    <ellipse cx="170" cy="230" rx="26" ry="18" transform="rotate(-30 170 230)"/>
+    <ellipse cx="225" cy="190" rx="26" ry="18" transform="rotate(20 225 190)"/>
+    <ellipse cx="800" cy="1010" rx="26" ry="18" transform="rotate(40 800 1010)"/>
+    <ellipse cx="740" cy="1060" rx="26" ry="18" transform="rotate(-10 740 1060)"/>
+  </g>
+</svg>

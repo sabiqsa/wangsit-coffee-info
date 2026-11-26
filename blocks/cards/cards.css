@@ -1,0 +1,128 @@
+/*
+ * Cards block
+ * Tiap baris = 1 kartu: | [gambar] | judul + teks |
+ *
+ * Variant:
+ *   Cards (featured) → kartu pertama besar, sisanya list horizontal di samping
+ *   Cards (compact)  → teks lebih kecil, tanpa garis
+ */
+.cards > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-6) var(--space-5);
+}
+
+.cards > ul > li {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-strong-color);
+  padding-top: var(--space-4);
+}
+
+.cards .cards-card-body {
+  margin-top: var(--space-4);
+}
+
+.cards .cards-card-body > :first-child {
+  margin-top: 0;
+}
+
+.cards .cards-card-body h3 {
+  margin-bottom: var(--space-2);
+  font-size: var(--heading-font-size-m);
+}
+
+.cards .cards-card-body p {
+  margin: 0;
+  color: var(--text-muted-color);
+  font-size: var(--body-font-size-s);
+}
+
+.cards .cards-card-image {
+  line-height: 0;
+}
+
+.cards > ul > li img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-m);
+}
+
+/* ===== variant: featured ===== */
+@media (width >= 900px) {
+  .cards.featured > ul {
+    grid-template-columns: 3fr 2fr;
+    grid-auto-rows: auto;
+    gap: 0 var(--space-7);
+  }
+
+  /* kartu pertama: besar, menempati semua baris kolom kiri */
+  .cards.featured > ul > li:first-child {
+    grid-row: 1 / span 99;
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .cards.featured > ul > li:first-child img {
+    aspect-ratio: 5 / 4;
+  }
+
+  .cards.featured > ul > li:first-child h3 {
+    font-size: var(--heading-font-size-l);
+  }
+
+  /* kartu lain: gambar kecil di kiri, teks di kanan */
+  .cards.featured > ul > li:not(:first-child) {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: var(--space-4);
+    align-items: start;
+    padding: var(--space-4) 0;
+  }
+
+  .cards.featured > ul > li:nth-child(2) {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .cards.featured > ul > li:not(:first-child) .cards-card-body {
+    margin-top: 0;
+  }
+
+  .cards.featured > ul > li:not(:first-child) img {
+    aspect-ratio: 1;
+  }
+}
+
+/* ===== variant: compact ===== */
+.cards.compact > ul > li {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.cards.compact .cards-card-body h3 {
+  font-size: var(--heading-font-size-s);
+}
+
+/* judul kartu yang berupa link: tetap terlihat seperti judul */
+.cards .cards-card-body h3 a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cards .cards-card-body h3 a:hover {
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+/* paragraf kedua di kartu = harga / info penting */
+.cards .cards-card-body p + p {
+  margin-top: var(--space-2);
+  color: var(--text-color);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}

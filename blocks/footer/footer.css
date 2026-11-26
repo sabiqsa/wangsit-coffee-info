@@ -1,0 +1,54 @@
+footer {
+  border-top: 1px solid var(--color-coffee-600); /* pemisah kalau section terakhir juga gelap */
+  background-color: var(--surface-inverse-color);
+  color: var(--text-inverse-color);
+  font-size: var(--body-font-size-xs);
+}
+
+footer .footer > div {
+  margin: auto;
+  max-width: var(--content-max-width);
+  padding: var(--space-7) var(--space-5) var(--space-5);
+}
+
+footer .footer .section {
+  margin: 0;
+}
+
+footer .footer .section > div {
+  padding: 0;
+}
+
+footer .footer h2,
+footer .footer h3 {
+  margin-top: 0;
+  font-size: var(--heading-font-size-s);
+}
+
+footer .footer p {
+  margin: 0 0 var(--space-2);
+}
+
+footer .footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+footer .footer a:any-link {
+  color: var(--color-caramel-300);
+}
+
+/* section terakhir di footer = baris copyright */
+footer .footer .section:last-child {
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-coffee-600);
+  color: var(--color-latte-200);
+}
+
+@media (width >= 900px) {
+  footer .footer > div {
+    padding: var(--space-7) var(--space-6) var(--space-5);
+  }
+}

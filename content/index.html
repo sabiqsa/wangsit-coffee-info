@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Di AEM beneran, bagian <head> ini otomatis diisi dari head.html + tabel Metadata. -->
+  <title>WangsitCoffee — Kopi Nusantara, langsung dari kebun</title>
+  <meta name="description" content="Biji kopi single-origin dari Gayo, Toraja, Lampung, dan Mandailing. Dipanggang per batch kecil, dikirim ke rumah kamu."/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <script nonce="aem" src="/scripts/aem.js" type="module"></script>
+  <script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+  <link rel="stylesheet" href="/styles/styles.css"/>
+</head>
+<body>
+  <header></header>
+  <main>
+
+    <!-- SECTION 1: hero -->
+    <div>
+      <div class="hero">
+        <div>
+          <div>
+            <p><picture><img src="/images/hero.svg" alt="Secangkir kopi dilihat dari atas, di meja kayu" width="960" height="1200"/></picture></p>
+            <p><strong>KOPI NUSANTARA · BELANJA ONLINE</strong></p>
+            <h1>Kopi Nusantara, langsung dari kebun.</h1>
+            <p>Biji single-origin dari Gayo, Toraja, Lampung, dan Mandailing. Dipanggang per batch kecil, siap diseduh di rumah.</p>
+            <p><strong><a href="https://wangsit-coffee.vercel.app/products">Belanja sekarang</a></strong></p>
+            <p><em><a href="https://wangsit-coffee.vercel.app/products?category=biji-bubuk-kopi">Lihat biji kopi</a></em></p>
+            <ul>
+              <li><strong>Asal</strong> 4 daerah, single-origin</li>
+              <li><strong>Roasting</strong> Per batch kecil</li>
+              <li><strong>Bayar</strong> Kartu, e-wallet &amp; QRIS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: kategori (cards biasa — 3 kategori setara) -->
+    <div>
+      <h2>Pilih cara ngopimu</h2>
+      <div class="cards">
+        <div>
+          <div><picture><img src="/images/cappuccino.svg" alt="Secangkir cappuccino" width="800" height="600"/></picture></div>
+          <div><h3><a href="https://wangsit-coffee.vercel.app/products?category=minuman-kopi">Minuman kopi</a></h3><p>Dari espresso sampai es kopi susu gula aren.</p></div>
+        </div>
+        <div>
+          <div><picture><img src="/images/beans.svg" alt="Biji kopi sangrai" width="800" height="600"/></picture></div>
+          <div><h3><a href="https://wangsit-coffee.vercel.app/products?category=biji-bubuk-kopi">Biji &amp; bubuk kopi</a></h3><p>Single origin untuk diseduh sendiri di rumah.</p></div>
+        </div>
+        <div>
+          <div><picture><img src="/images/bottle.svg" alt="Botol cold brew" width="800" height="600"/></picture></div>
+          <div><h3><a href="https://wangsit-coffee.vercel.app/products?category=kopi-botolan">Kopi botolan</a></h3><p>Cold brew siap minum, tahan di kulkas.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: produk favorit (cards featured — ada hierarki) -->
+    <div>
+      <p><strong>PALING DISUKAI</strong></p>
+      <h2>Yang bikin orang balik lagi</h2>
+      <div class="cards featured">
+        <div>
+          <div><picture><img src="/images/kopi-susu.svg" alt="Es kopi susu gula aren" width="800" height="600"/></picture></div>
+          <div><h3>Es Kopi Susu Gula Aren</h3><p>Espresso dingin dengan susu segar dan gula aren asli. Favorit semua kalangan — sudah 320 gelas terjual, rating 4.9.</p><p>Rp28.000</p></div>
+        </div>
+        <div>
+          <div><picture><img src="/images/affogato.svg" alt="Affogato" width="800" height="600"/></picture></div>
+          <div><h3>Affogato</h3><p>Es krim vanilla yang "ditenggelamkan" dalam espresso panas. Rating 4.9.</p><p>Rp35.000</p></div>
+        </div>
+        <div>
+          <div><picture><img src="/images/pour-over.svg" alt="Kopi seduh manual V60" width="800" height="600"/></picture></div>
+          <div><h3>V60 Manual Brew</h3><p>Single origin diseduh manual. Pilih light, medium, atau dark roast.</p><p>Rp38.000</p></div>
+        </div>
+      </div>
+      <p><em><a href="/menu">Lihat semua produk</a></em></p>
+    </div>
+
+    <!-- SECTION 4: asal kopi (cream + split: teks kiri, block menu kanan) -->
+    <div class="cream split">  <!-- author: tabel "Section Metadata" | Style | cream, split | -->
+      <h2 id="asal">Kenali asal kopimu</h2>
+      <p>Tiap daerah punya karakter rasa sendiri. Mulai dari yang paling cocok dengan seleramu — semua bisa dibeli dalam bentuk biji atau bubuk.</p>
+      <p><strong><a href="https://wangsit-coffee.vercel.app/products?category=biji-bubuk-kopi">Belanja biji kopi</a></strong></p>
+      <div class="menu">
+        <div><div>Gayo <em>Arabika</em></div><div>Aceh. Floral, fruity, acidity medium</div><div>Rp75.000</div></div>
+        <div><div>Toraja</div><div>Sulawesi Selatan. Earthy, aftertaste coklat gelap</div><div>Rp85.000</div></div>
+        <div><div>Mandailing</div><div>Sumatera Utara. Full body, acidity rendah</div><div>Rp60.000</div></div>
+        <div><div>Lampung <em>Robusta</em></div><div>Lampung. Robusta tebal, pahit yang bersih</div><div>Rp55.000</div></div>
+      </div>
+    </div>
+
+    <!-- SECTION 5: ajakan penutup (dark + center) -->
+    <div class="dark center">  <!-- author: tabel "Section Metadata" | Style | dark, center | -->
+      <h2>Ngopi enak tanpa keluar rumah.</h2>
+      <p>Pesan online, bayar pakai kartu, e-wallet, atau QRIS, lalu tinggal tunggu kopinya sampai di depan pintu.</p>
+      <p><strong><em><a href="https://wangsit-coffee.vercel.app/products">Mulai belanja di WangsitCoffee</a></em></strong></p>
+    </div>
+  </main>
+  <footer></footer>
+</body>
+</html>
